@@ -1,13 +1,4 @@
-/target
-
-
-# Added by cargo
-#
-# already existing elements were commented out
-
-#/target
-
-
-/test
-
-Cargo.lock
+*/target/*
+*.ku
+*/test1
+*/Cargo.lock
