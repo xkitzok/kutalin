@@ -2,3 +2,4 @@
 *.ku
 */test1
 */Cargo.lock
+*.kvm
